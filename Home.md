@@ -216,7 +216,7 @@
 
 ---
 
-## 📦 Module 6: Page Object Model (POM)
+## 📦 [Module-6: Page Object Model Pattern](https://github.com/rkb-sdet/Selenium_ByPawanKumar/wiki/Module-6:-Page-Object-Model-(POM))
 
 - POM Pattern  
 - Page Factory  
